@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">Till Eulenspiegel</title>
+      <respStmt xml:id="textsource-1" corresp="#availability-textsource-1">
+        <orgName>Deutsche Digitale Bibliothek</orgName>
+        <resp>
+          <note type="remarkResponsibility">Bereitstellung der Texttranskription.</note>
+          <note type="remarkRevisionDTA">Bitte beachten Sie, dass die aktuelle Transkription (und Textauszeichnung) mittlerweile nicht mehr dem Stand zum Zeitpunkt der Übernahme des Werkes in das DTA entsprechen muss.</note>
+          <ref target="https://www.deutsche-digitale-bibliothek.de/item/OWLUULQU46SKVP7N5YDJ5MXSRP5TMBCO"/>
+          <date type="importDTA">2026-03-16T16:09:56Z</date>
+        </resp>
+      </respStmt>
+      <respStmt>
+        <orgName ref="https://www.bbaw.de">Berlin-Brandenburgische Akademie der Wissenschaften (BBAW)</orgName>
+        <resp>
+          <note type="remarkResponsibility">Langfristige Bereitstellung der DTA-Ausgabe</note>
+          <ref target="https://www.bbaw.de"/>
+        </resp>
+      </respStmt>
+    </titleStmt>
+    <editionStmt><edition>Vollständige digitalisierte Ausgabe., Monographie</edition></editionStmt>
+    <extent>
+      <measure type="images"></measure>
+      <measure type="tokens"></measure>
+      <measure type="types"></measure>
+      <measure type="characters"></measure>
+    </extent>
+    <publicationStmt>
+      <publisher xml:id="DTACorpusPublisher">
+        <email>dta@bbaw.de</email>
+        <orgName role="project">Deutsches Textarchiv</orgName>
+        <orgName role="hostingInstitution" xml:lang="en">Berlin-Brandenburg Academy of Sciences and Humanities (BBAW)</orgName>
+        <orgName role="hostingInstitution" xml:lang="de">Berlin-Brandenburgische Akademie der Wissenschaften (BBAW)</orgName>
+        <address>
+          <addrLine>Jägerstr. 22/23, 10117 Berlin</addrLine>
+          <country>Germany</country>
+        </address>
+      </publisher>
+      <pubPlace>Berlin</pubPlace>
+      <date type="publication">2026-03-16T16:09:56Z</date>
+      <availability xml:id="availability-textsource-1" corresp="#textsource-1" status="unknown">
+        <licence/>
+      </availability>
+    </publicationStmt>
+    <notesStmt>
+      <note type="remarkDocument">Datengeber: Internationale Jugenbibliothek</note>
+    </notesStmt>
+    <sourceDesc>
+      <bibl type="M"></bibl>
+      <biblFull>
+        <titleStmt>
+        <title level="m" type="main">Till Eulenspiegel</title>
+        </titleStmt>
+        <editionStmt>
+          <edition n="1"/>
+        </editionStmt>
+        <publicationStmt>
+          <publisher/>
+            <pubPlace>Leipzig</pubPlace>
+          <date type="publication">1902</date>
+        </publicationStmt>
+      </biblFull>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <p>
+          Bogensignaturen: keine Angabe;
+          Druckfehler: keine Angabe;
+          fremdsprachliches Material: keine Angabe;
+          Geminations-/Abkürzungsstriche: keine Angabe;
+          Hervorhebungen (Antiqua, Sperrschrift, Kursive etc.): keine Angabe;
+          i/j in Fraktur: keine Angabe;
+          I/J in Fraktur: keine Angabe;
+          Kolumnentitel: keine Angabe;
+          Kustoden: keine Angabe;
+          langes s (ſ): keine Angabe;
+          Normalisierungen: keine Angabe;
+          rundes r (&amp;#xa75b;): keine Angabe;
+          Seitenumbrüche markiert: keine Angabe;
+          Silbentrennung: keine Angabe;
+          u/v bzw. U/V: keine Angabe;
+          Vokale mit übergest. e: keine Angabe;
+          Vollständigkeit: keine Angabe;
+          Zeichensetzung: keine Angabe;
+          Zeilenumbrüche markiert: keine Angabe;
+      </p>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <textClass>
+    </textClass>
+  </profileDesc>
+</teiHeader>
+ <text>
+ <body>
+ <p>
+<lb/>saader and sayom So ware Calenspieger an einem Tage dreimal getauft. und G.
+<lb/>Der kleine Till gedieh und war wie ein rotbackiger Apfel, und als er so
+<lb/>alt war, daß er stehen und gehen konnte, trieb er mit anderen Kindern
+<lb/>mancherlei Spiele, und lustig wie ein Aff' tummelte er sich im Grase. Und schon als
+<lb/>er drei Jahre alt war, befliß er sich allerlei Schalkheiten, so daß die Nachbarn sich bei
+<lb/>seinem Vater des öfteren beklagten. Das dauerte so lange, bis Klaus Eulenspiegel
+<lb/>von Kneitlingen weg ins Magdeburgische an die Saale zog, wo Tills Mutter her
+<lb/>war. Dort starb der alte Klaus Eulenspiegel bald danach. Da blieb die Mutter
+<lb/>mit ihrem Sohne in diesem Dorfe, und als Eulenspiegel so weit war, daß er
+<lb/>ein Handwerk erlernen konnte, zeigte er recht wenig Lust dazu, obwohl seine Mutter
+<lb/>und er alles verzehrt hatten, was sie besaßen, und es am nötigsten fehlte. Dafür
+<lb/>lernte er mancherlei Gaukelei, übte sich auf dem Seile zu gehen, das er sich
+<lb/>c. dem Boden des Hauses gezogen hatte, denn seine Mutter mochte derlei
+</p>
+ </body>
+ </text>
+</TEI>
